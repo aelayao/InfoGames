@@ -35,7 +35,7 @@ nav a, #text_desc{
     font-family: Arimo Bold;
     
 }
-#sub_articulos, #sustitulo{
+#sub_articulos, #sustitulo, #sustitulob{
     font-family: Gaj;
 }
 #sub_articulos{
@@ -84,6 +84,9 @@ nav a, #text_desc{
 }
 #sustitulo{
     font-size: 40px;
+}
+#sustitulob{
+    font-size: 50px;
 }
 footer{
     padding: 10px;

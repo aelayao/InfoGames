@@ -50,7 +50,7 @@
                     <textarea name="descripcion" id="descripcion" class="inpt_med" rows="10" cols="50"></textarea><br><br>
 
                     <label for="img_p" class="lbl">Imagen principal:</label><br>
-                    <input type="file" id="img_p browser-default"><br><br>
+                    <input type="file" id="img_p" class="browser-default"><br><br>
 
                     <label for="subtit" class="lbl">Subtítulo de sección:</label><br>
                     <input type="text" class="inpt browser-default" id="subtit"><br><br>

@@ -26,6 +26,9 @@
                     <section class="container col s12 m12 l12">
                         <a href="index.html" class="right"><img src="imgs/logo.png" alt="info games logo"
                                 class="responsive-img s1 l3 m2 hide-on-med-and-down" width="300"></a>
+                        <ul class="right s12 l12 m12">
+                            <li><a href="#" class="grey-text text-darken-4 show-on-medium-and-down hide-on-med-and-up">InfoGames</a></li>
+                        </ul>
                         
                     </section>
                 </nav>
@@ -34,13 +37,13 @@
 
 
         <div class="row margen">
-            <aside class="col s12 m3 l3 right">
-                <img src="imgs/graphic3.png" alt="Consolas de mano" class="imagen-lateral-consolas-verde" width="380">
+            <aside class="col l3 right hide-on-med-and-down">
+                <img src="imgs/graphic3.png" alt="Consolas de mano" class="responsive-img" width="480">
             </aside>
 
-            <main class="col s12 m9 l9 grey lighten-5 left" id="cont_lateral">
+            <main class="col s12 m12 l9 grey lighten-5 left" id="cont_lateral">
 
-                <h1 id="sustitulo" >Registrarse</h1>
+                <h1 id="sustitulob" >Registrarse</h1>
                 <form action="">
                     <label for="correo" class="lbl">Correo electronico:</label><br>
                     <input type="text" name="correo" id="correo"class="inpt browser-default" required>
