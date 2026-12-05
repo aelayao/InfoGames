@@ -1,3 +1,12 @@
+<?php
+
+    session_start();
+    if(isset($_SESSION["usuario"])){
+            header("refresh:0; url=pags_usr/home.php");
+            die();
+    }
+    
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -24,10 +33,10 @@
             <header>
                 <nav class="row yellow darken-1 right-align g-5">
                     <section class="container col s12 m12 l12">
-                        <a href="index.html" class="right"><img src="imgs/logo.png" alt="info games logo"
+                        <a href="index.php" class="right"><img src="imgs/logo.png" alt="info games logo"
                                 class="responsive-img s1 l3 m2 hide-on-med-and-down" width="300"></a>
                         <ul class="right s12 l12 m12">
-                            <li><a href="#" class="grey-text text-darken-4 show-on-medium-and-down hide-on-med-and-up">InfoGames</a></li>
+                            <li><a href="index.php" class="grey-text text-darken-4 show-on-medium-and-down hide-on-med-and-up navi nav3">InfoGames</a></li>
                         </ul>
                         
                     </section>
@@ -44,16 +53,16 @@
             <main class="col m12 l9 grey lighten-5 left" id="cont_lateral">
 
                 <h1 id="sustitulob" >Iniciar sesión</h1>
-                <form action="">
-                    <label for="correo" class="lbl">Correo electronico:</label><br>
-                    <input type="text" name="correo" id="correo"class="inpt browser-default" required>
+                <form action="services/usuario.php" method="POST">
+                    <label for="usuario" class="lbl">Usuario:</label><br>
+                    <input type="text" name="usuario" id="usuario"class="inpt browser-default" required>
                     <br><br>
-                    <label for="contra" class="lbl">Contraseña:</label><br>
-                    <input type="password" name="contra" id="contra" class="inpt browser-default" required>
+                    <label for="contr" class="lbl">Contraseña:</label><br>
+                    <input type="password" name="contr" id="contr" class="inpt browser-default" required>
                     <br><br><br><br><br>
-                    <section class="col offset-l7">
-                        <button type="submit" class="boton light-green accent-4 row">INICIAR SESIÓN</button><br>
-                        <a href="registro.html" class="right-align row link_reg">¿No tienes cuenta? Registrate aquí...</a>
+                    <section class="col offset-l7 offset-m3 offset-s1">
+                        <input type="submit" value="INICIAR SESION" name="request" class="boton light-green accent-4 row"><br>
+                        <a href="registro.php" class="right-align row link_reg">¿No tienes cuenta? Registrate aquí...</a>
                     </section>
                     
                 </form>
@@ -61,14 +70,14 @@
         </div>
     </div><br><br>
     <footer class="right-align grey-text text-lighten-5 grey darken-4 row">
-        <section class="col s1 offset-s7 l2 offset-l8 m1 offset-m8">
+        <section class="col s1 offset-s6 l2 offset-l8 m1 offset-m8">
             <div class="blue-grey darken-2">
-                <a href="https://instagram.com"><img src="imgs/inst.png" alt="red social" class="sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
-                <a href="https://facebook.com"><img src="imgs/fb.png" alt="red social" class=" sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
-                <a href="https://x.com/?lang=es"><img src="imgs/twt.png" alt="red social" class=" sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
+                <a href="https://instagram.com"><img src="imgs/inst.png" alt="red social" class="sns right"></a>
+                <a href="https://facebook.com"><img src="imgs/fb.png" alt="red social" class=" sns right"></a>
+                <a href="https://x.com/?lang=es"><img src="imgs/twt.png" alt="red social" class=" sns right"></a>
             </div>
         </section>
-        <section class="col right-align s4 l2 m3 grey-text text-lighten-5">
+        <section class="col right-align s5 l2 m3 grey-text text-lighten-5">
             <h4>InfoGames</h4>
             <p>Wiki de videojuegos</p>
             <p>TID 4°A</p>

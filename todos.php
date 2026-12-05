@@ -1,3 +1,12 @@
+<?php
+
+    session_start();
+    if(isset($_SESSION["usuario"])){
+            header("refresh:0; url=pags_usr/home.php");
+            die();
+    }
+    
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -25,16 +34,14 @@
             <header>
                 <nav class="row yellow darken-1 right-align g-5">
                     <section class="container col s12 m12 l12">
-                        <a href="#" class="left"><img src="imgs/logo.png" alt="info games logo"
+                        <a href="index.php" class="left"><img src="imgs/logo.png" alt="info games logo"
                                 class="responsive-img s1 l3 m2 hide-on-med-and-down" width="300"></a>
-                        <ul class="right s12 l12 m12">
-                            <li><a href="#"
-                                    class="grey-text text-darken-4 show-on-medium-and-down hide-on-med-and-up">InfoGames</a>
-                            <li><a href="todos.html" class="grey-text text-darken-4 " id="nav1">todos los artículos</a>
+                        <ul class="right s10 l12 m12">
+                            <li><a href="index.php" class="grey-text text-darken-4 show-on-medium-and-down hide-on-med-and-up navi nav3">InfoGames</a></li>
+                            <li><a href="todos.php" class="grey-text text-darken-4 navi" id="nav1">todos los artículos</a>
                             </li>
-                            <li><a href="sesion.html" class="grey-text text-darken-4" id="nav2">iniciar
-                                    sesión</a></li>
-                            <li><a href="registro.html" class="grey-text text-darken-4" id="nav3">registrarse</a>
+                            <li><a href="sesion.php" class="grey-text text-darken-4 navi" id="nav2">iniciar sesión</a></li>
+                            <li><a href="registro.php" class="grey-text text-darken-4 navi nav3 hide-on-small-only">registrarse</a>
                             </li>
                         </ul>
                     </section>
@@ -42,9 +49,9 @@
             </header>
         </div>
 
-        <h1 id="sub_articulos" class="text-light-green text-accent-4 left s2 l7 m4 flow-text">Todos los Artículos</h1>
+        <h1 id="sub_articulos" class="text-light-green text-accent-4 right s2 l7 m4 flow-text">Todos los Artículos</h1>
         <div class="row margen">
-            <main class="col s12 m12 l12 grey lighten-5" id="cont_lateral">
+            <main class="col s12 m12 l12 grey lighten-5" id="cont_gen">
                 <section class="row center valign-wrapper">
                     <div class="tarjetas col s12 m5 l3">
                         <div class="center-align cont_img_sh">
@@ -136,28 +143,23 @@
                 </section>
 
             </main>
-        </div><br><br>
+        </div><br><br></div>
         <footer class="right-align grey-text text-lighten-5 grey darken-4 row">
-            <section class="col s1 offset-s7 l2 offset-l8 m1 offset-m8">
-                <div class="blue-grey darken-2">
-                    <a href="https://instagram.com"><img src="imgs/inst.png" alt="red social"
-                            class="sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
-                    <a href="https://facebook.com"><img src="imgs/fb.png" alt="red social"
-                            class=" sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
-                    <a href="https://x.com/?lang=es"><img src="imgs/twt.png" alt="red social"
-                            class=" sns blue-grey darken-2 left p-5 m-6 responsive-img"></a>
-                </div>
-
-
-            </section>
-            <section class="col right-align s4 l2 m3 grey-text text-lighten-5">
-                <h4>InfoGames</h4>
-                <p>Wiki de videojuegos</p>
-                <p>TID 4°A</p>
-                <p>Derechos Reservados&copy;</p>
-            </section>
-        </footer>
-
+        <section class="col s1 offset-s6 l2 offset-l8 m1 offset-m8">
+            <div class="blue-grey darken-2">
+                <a href="https://instagram.com"><img src="imgs/inst.png" alt="red social" class="sns right"></a>
+                <a href="https://facebook.com"><img src="imgs/fb.png" alt="red social" class=" sns right"></a>
+                <a href="https://x.com/?lang=es"><img src="imgs/twt.png" alt="red social" class=" sns right"></a>
+            </div>
+        </section>
+        <section class="col right-align s5 l2 m3 grey-text text-lighten-5">
+            <h4>InfoGames</h4>
+            <p>Wiki de videojuegos</p>
+            <p>TID 4°A</p>
+            <p>Derechos Reservados&copy;</p>
+        </section>
+    </footer>
+    
 
 </body>
 
