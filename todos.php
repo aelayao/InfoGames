@@ -52,95 +52,91 @@
         <h1 id="sub_articulos" class="text-light-green text-accent-4 right s2 l7 m4 flow-text">Todos los Artículos</h1>
         <div class="row margen">
             <main class="col s12 m12 l12 grey lighten-5" id="cont_gen">
-                <section class="row center valign-wrapper">
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                <section class="row right-align">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/terraria.jpg" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Terraria</b></p>
+                            <p class="left-align">Terraria es un videojuego sandbox 2D de acción, exploración, construcción y combate contra jefes.</p>
+                            <a href="pags_art/art4.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/cytus_logo.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Cytus</b></p>
+                            <p class="left-align">Cytus es un juego musical de ritmo con línea de escaneo y música electrónica.</p>
+                            <a href="pags_art/art2.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/imagen2MK.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Mario Kart World</b></p>
+                            <p class="left-align">Mario Kart World es la decimosexta entrega de la serie Mario Kart.</p>
+                            <a href="pags_art/art3.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                </section>
-
-                <section class="row center valign-wrapper">
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                    
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/Vampire_Savior1.jpg" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Vampire Savior: The Lord of Vampire</b></p>
+                            <p class="left-align">Vampire Savior es la tercera entrega de la serie Darkstalkers.</p>
+                            <a href="pags_art/art1.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/logo5.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Stardew Valley</b></p>
+                            <p class="left-align">Stardew Valley es un juego de simulación de granjas y rol.</p>
+                            <a href="pags_art/art5.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/logo6.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b> Skullgirls</b></p>
+                            <p class="left-align">RPG de peleas 2D lleno de personajes para coleccionar, mejorar y personalizar mientras buscas a la misteriosa SKULLGIRL.</p>
+                            <a href="pags_art/art6.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                </section>
-
-                <section class="row center valign-wrapper">
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                    
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/logo7.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Hollow Knight: Silksong</b></p>
+                            <p class="left-align">Una épica aventura de acción a través de un vasto reino en ruinas de insectos y héroes.</p>
+                            <a href="pags_art/art7.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/logo8.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Omori</b></p>
+                            <p class="left-align">OMORI es un juego de RPG de terror psicológico surrealista de la serie Maker desarrollado por OMOCAT.</p>
+                            <a href="pags_art/art8.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                    <div class="tarjetas col s12 m5 l3">
-                        <div class="center-align cont_img_sh">
-                            <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <div class="tarjetas_tods col s12 m6 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="imgs/imagen3_FNAF.png" alt="imagen artículo" class="tods_img">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Five Nights at Freddy's</b></p>
+                            <p class="left-align">Five Nights At Freddy's es un vídeojuego de horror indie.</p>
+                            <a href="pags_art/art9.php" class="link_reg right-align">Ver más...</a>
                         </div>
-                        <p class="left-align truncate lbl"><b>Artículo</b></p>
-                        <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                        <a href="articulo.html" class="link_reg right-align">Ver más...</a>
-                    </div>
 
-                </section>
+                    </section>
 
             </main>
         </div><br><br></div>

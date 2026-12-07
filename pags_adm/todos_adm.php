@@ -1,4 +1,13 @@
+<?php
 
+    session_start();
+    //validación si no tiene sesión
+    if(!isset($_SESSION["usuario"])){
+        header("refresh:0; url=../login.php");
+        die();
+    }
+
+?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -45,7 +54,7 @@
             <div class="row margen">
                 <main class="col s12 m12 l12 grey lighten-5" id="cont_gen">
                     <section class="row center valign-wrapper">
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>
@@ -55,7 +64,7 @@
                             <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
                         </div>
 
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>
@@ -65,40 +74,7 @@
                             <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
                         </div>
 
-                        <div class="tarjetas col s12 m5 l3">
-                            <div class="center-align cont_img_sh">
-                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
-                            </div>
-                            <p class="left-align truncate lbl"><b>Artículo</b></p>
-                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                            <a href="" class="elim left">Eliminar</a>
-                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
-                        </div>
-
-                    </section>
-
-                    <section class="row center valign-wrapper">
-                        <div class="tarjetas col s12 m5 l3">
-                            <div class="center-align cont_img_sh">
-                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
-                            </div>
-                            <p class="left-align truncate lbl"><b>Artículo</b></p>
-                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                            <a href="" class="elim left">Eliminar</a>
-                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
-                        </div>
-
-                        <div class="tarjetas col s12 m5 l3">
-                            <div class="center-align cont_img_sh">
-                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
-                            </div>
-                            <p class="left-align truncate lbl"><b>Artículo</b></p>
-                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
-                            <a href="" class="elim left">Eliminar</a>
-                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
-                        </div>
-
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>
@@ -111,7 +87,7 @@
                     </section>
 
                     <section class="row center valign-wrapper">
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>
@@ -121,7 +97,7 @@
                             <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
                         </div>
 
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>
@@ -131,7 +107,40 @@
                             <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
                         </div>
 
-                        <div class="tarjetas col s12 m5 l3">
+                        <div class="tarjetas_tods col s12 m4 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Artículo</b></p>
+                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
+                            <a href="" class="elim left">Eliminar</a>
+                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
+                        </div>
+
+                    </section>
+
+                    <section class="row center valign-wrapper">
+                        <div class="tarjetas_tods col s12 m4 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Artículo</b></p>
+                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
+                            <a href="" class="elim left">Eliminar</a>
+                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
+                        </div>
+
+                        <div class="tarjetas_tods col s12 m4 l4">
+                            <div class="center-align cont_img_sh">
+                                <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                            </div>
+                            <p class="left-align truncate lbl"><b>Artículo</b></p>
+                            <p class="left-align">descripción chica muy descriptiva o algo no sé, texto texto texto</p>
+                            <a href="" class="elim left">Eliminar</a>
+                            <a href="art_admin.php" class="link_reg right-align">Ver más...</a>
+                        </div>
+
+                        <div class="tarjetas_tods col s12 m4 l4">
                             <div class="center-align cont_img_sh">
                                 <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
                             </div>

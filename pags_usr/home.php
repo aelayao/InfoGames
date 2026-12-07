@@ -66,26 +66,26 @@
             <section class="row center valign-wrapper">
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/Vampire_Savior1.jpg" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="pags_art/art_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Vampire Savior: The Lord of Vampire</b></p>
+                    <a href="pags_art/art1_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-small-only">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/cytus_logo.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="pags_art/art_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Cytus</b></p>
+                    <a href="pags_art/art2_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-med-and-down">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/imagen2MK.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="pags_art/art_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Mario Kart World</b></p>
+                    <a href="pags_art/art3_usr.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
             </section>
             <div id="linea_verde" class="center-align mt-6"></div>

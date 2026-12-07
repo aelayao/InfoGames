@@ -52,13 +52,14 @@
         <div class="row margen">
             <aside class="col s12 m3 l2 blue-grey darken-2 grey-text text-lighten-5">
                 <h3 id="sustitulo">Indice</h3>
-                <p><b>Nombre</b></p>
+                <p><b> Skullgirls</b></p>
                 <ul class="browser-default">
-                    <li><a href="#" class="grey-text text-lighten-5">Contenido</a></li>
-                    <li><a href="#" class="grey-text text-lighten-5">Subtítulo</a>
+                    <li><a href="#ttl" class="grey-text text-lighten-5">Contenido</a></li>
+                    <li><a href="#hist" class="grey-text text-lighten-5">Historia</a>
                         <ul class="browser-default">
-                            <li><a href="#" class="grey-text text-lighten-5">Contenido</a></li>
-                            <li><a href="#" class="grey-text text-lighten-5">Contenido</a></li>
+                            
+                            <li><a href="#gal" class="grey-text text-lighten-5">Galeria</a></li>
+                            <li><a href="#com" class="grey-text text-lighten-5">Comentarios</a></li>
                         </ul>
                     </li>
                 </ul>
@@ -66,37 +67,38 @@
 
             <main class="col s12 m9 l10 grey lighten-5" id="cont_lateral">
                 <section>
-                    <h2 class="indigo lighten-4">Nombre de juego</h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore
-                        et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
-                        ut
-                        aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                        cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-                        culpa qui officia deserunt mollit anim id est laborum</p>
+                    <h2 id="ttl" class="indigo lighten-4"> Skullgirls</h2>
+                    <p>
+                      Skullgirls (En japones: スカルガールズ) es un juego de peleas 2D descargable y desarrollado 
+                      por Lab Zero Games (anteriormente Reverge Labs) y publicado por Autumn Games y Konami. 
+                      Fue lanzado para PlayStation Network en Norteamérica el 10 de Abril de 2012 y en Xbox Live Arcade 
+                      un día más tarde el 11 de Abril de 2012, después fue lanzado en Europa el 2 de Mayo de 2012, 
+                      finalmente fue lanzada la versión para PC del juego en Steam el 22 de Agosto de 2013.
+                    </p>
                     <div class="center-align cont_img">
-                        <img src="../../imgs/imagen_plhdr.png" alt="imagen" class="responsive-img">
+                        <img src="../../imgs/banner6.png" alt="imagen" class="responsive-img">
                     </div>
 
                 </section>
                 <section>
-                    <h4 class="indigo lighten-4 subt">Subtítulo</h4>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-                        labore
-                        et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
-                        ut
-                        aliquip ex ea commodo consequat. </p>
+                    <h4 id="hist" class="indigo lighten-4 subt">Historia</h4>
+                    <p>
+                       Situado en el Reino Canopy, los personajes están luchando por la oportunidad de controlar 
+                       el misterioso Skull Heart, un artefacto con la capacidad de conceder deseos, aunque a un costo considerable. 
+                       La Skullgirl es un monstruo que acecha a la humanidad: es el resultado de las que tienen un alma impura 
+                       por intentar utilizar el Skull Heart.
+                    </p>
                 </section>
                 <section>
-                    <h2 class="indigo lighten-4">Galeria</h2>
+                    <h2 id="gal" class="indigo lighten-4">Galeria</h2>
                     <div class="center-align">
-                        <img src="../../imgs/imagen_plhdr.png" alt="imagen" class="center-align cont_img responsive-img">
-                        <img src="../../imgs/imagen_plhdr.png" alt="imagen" class="center-align cont_img responsive-img">
-                        <img src="../../imgs/imagen_plhdr.png" alt="imagen" class="center-align cont_img responsive-img">
+                        <img src="../../imgs/imagen1_SK.png" alt="imagen" class="center-align cont_img responsive-img">
+                        <img src="../../imgs/imagen2_SK.png" alt="imagen" class="center-align cont_img responsive-img">
+                        <img src="../../imgs/imagen3_SK.png" alt="imagen" class="center-align cont_img responsive-img">
                     </div>
                 </section>
                 <section>
-                    <h2 class="indigo lighten-4">Comentarios</h2>
+                    <h2 id="com" class="indigo lighten-4">Comentarios</h2>
                     <section>
                         <div class="row valign-wrapper">
                             <div class="col s1 m1 l1">

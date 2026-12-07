@@ -53,18 +53,18 @@
             <main class="col s12 m12 l9 grey lighten-5 left" id="cont_lateral">
 
                 <h1 id="sustitulob" >Registrarse</h1>
-                <form action="sesion.php">
+                <form action="services/usuario.php" method="POST">
                     <label for="correo" class="lbl">Correo electronico:</label><br>
-                    <input type="text" name="correo" id="correo"class="inpt browser-default" required>
+                    <input type="email" name="correo" id="correo"class="inpt browser-default" required>
                     <br><br>
                     <label for="nom" class="lbl">Nombre de usuario:</label><br>
-                    <input type="text" name="nom" id="nom" class="inpt browser-default" required>
+                    <input type="text" name="usuario" id="usuario" class="inpt browser-default" required>
                     <br><br>
                     <label for="contra" class="lbl">Contraseña:</label><br>
-                    <input type="password" name="contra" id="contra" class="inpt browser-default" required>
+                    <input type="password" name="contr" id="contr" class="inpt browser-default" required>
                     <br><br>
                     <section class="col offset-l7 offset-m3 offset-s1">
-                        <input type="submit" class="boton teal accent-3 row" value="REGISTRARSE"><br>
+                        <input type="submit" class="boton teal accent-3 row" name="request" value="REGISTRARSE"><br>
                         <a href="sesion.php" class="right-align row link_reg">¿Ya tienes cuenta? Inicia sesión aquí...</a>
                     </section>
                     

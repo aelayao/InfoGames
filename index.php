@@ -64,26 +64,26 @@
             <section class="row center valign-wrapper">
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3">
                     <div class="center-align cont_img">
-                        <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="imgs/logo8.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="articulo.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Omori</b></p>
+                    <a href="pags_art/art8.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-small-only">
                     <div class="center-align cont_img">
-                        <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="imgs/logo7.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="articulo.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Hollow Knight: Silksong</b></p>
+                    <a href="pags_art/art7.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-med-and-down">
                     <div class="center-align cont_img">
-                        <img src="imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="imgs/logo_terraria.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="articulo.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Terraria</b></p>
+                    <a href="pags_art/art4.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
             </section>
             <div id="linea_verde" class="center-align mt-6"></div>

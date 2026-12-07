@@ -1,3 +1,13 @@
+<?php
+
+    session_start();
+    //validación si no tiene sesión
+    if(!isset($_SESSION["usuario"])){
+        header("refresh:0; url=../login.php");
+        die();
+    }
+
+?>
 <!DOCTYPE html>
 <html lang="es">
 
