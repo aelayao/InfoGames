@@ -233,6 +233,13 @@ h2, .subt{
     color: var(--negro);
     margin: 25px 15px;
 }
+#logout{
+    background-color: transparent;
+    border: 0px solid transparent;
+    font-family: Arimo Bold;
+    font-size: 15px;
+}
+
 
 @font-face {
     font-family: GP;

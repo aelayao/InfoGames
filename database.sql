@@ -8,6 +8,14 @@ create table usuarios (
     status int(1) NOT NULL DEFAULT 1
 );
 
+insert into usuarios (usu, pass, correo) values 
+("gato777", "7890", "gato777@gmail.com"),
+("casimiro", "csmr123", "casimiro@gmail.com"),
+("juan", "juan123", "juanin@gmail.com"),
+("perro222", "2222", "perro@gmail.com"),
+("admin", "12345", "adm@gmail.com"),
+("bananin", "bbna", "nanaba@gmail.com");
+
 /*create table status(
     id_stat int(1) PRIMARY KEY AUTO_INCREMENT,
     status int(1) NOT NULL DEFAULT 1,

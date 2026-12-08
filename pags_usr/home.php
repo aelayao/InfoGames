@@ -3,7 +3,15 @@
     session_start();
     //validación si no tiene sesión
     if(!isset($_SESSION["usuario"])){
-        header("refresh:0; url=../login.php");
+        header("refresh:0; url=../index.php");
+        die();
+    }
+    /*if($_SESSION["admin"] == true){
+        header("refresh:0; url=pags_adm/home_adm.php");
+        die();
+    }*/
+    if(!empty($_SESSION["admin"])){
+        header("refresh:0; url=../pags_adm/home_adm.php");
         die();
     }
 
@@ -43,9 +51,13 @@
                             <li><a href="todos_usr.php" class="grey-text text-darken-4 navi" id="nav1">todos los artículos</a>
                             </li>
                             <li><a href="perfil.php" class="grey-text text-darken-4 navi" id="nav2">perfil</a></li>
-                            <form action="../services/usuario.php" class="browser-default" >
-                                <li><a href="" class="grey-text text-darken-4 navi nav3">cerrar sesión <input type="submit" value="cerrar sesion" name="request"></a>
-                            </form>
+                            <li>
+                                <form action="../services/usuario.php" class="browser-default">
+                                    <a href="" class="grey-text text-darken-4 navi nav3"><input type="submit" id="logout" value="cerrar sesion" name="request"></a>
+                                </form>
+                                
+                            </li>
+                            
                         </ul>
                     </section>
                 </nav>

@@ -1,12 +1,14 @@
 <?php
 
     session_start();
-    //validación si no tiene sesión
     if(!isset($_SESSION["usuario"])){
-        header("refresh:0; url=../login.php");
+        header("refresh:0; url=../index.php");
         die();
     }
-
+    if(empty($_SESSION["admin"])){
+        header("refresh:0; url=../pags_usr/home.php");
+        die();
+    }
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -42,7 +44,11 @@
                             <li><a href="todos_adm.php" class="grey-text text-darken-4 navi hide-on-small-only" id="nav1">todos los artículos</a>
                             </li>
                             <li><a href="perfil_adm.php" class="grey-text text-darken-4 navi" id="nav2">perfil</a></li>
-                            <li><a href="" class="grey-text text-darken-4 navi nav3">cerrar sesión</a>
+                            <li>
+                                <form action="../services/usuario.php" class="browser-default">
+                                    <a href="" class="grey-text text-darken-4 navi nav3"><input type="submit" id="logout" value="cerrar sesion" name="request"></a>
+                                </form>
+                                
                             </li>
                         </ul>
                     </section>
@@ -64,26 +70,26 @@
             <section class="row center valign-wrapper">
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/logo5.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="art_admin.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Stardew Valley</b></p>
+                    <a href="pags_art/art5_adm.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-small-only">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/imagen2_SK.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="art_admin.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>SkullGirls</b></p>
+                    <a href="pags_art/art6_adm.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
 
                 <div class=" indigo lighten-4 tarjetas col s12 m5 l3 hide-on-med-and-down">
                     <div class="center-align cont_img">
-                        <img src="../imgs/imagen_plhdr.png" alt="imagen artículo" class="responsive-img" width="180">
+                        <img src="../imgs/imagen3_FNAF.png" alt="imagen artículo" class="responsive-img tods_img" width="180">
                     </div>
-                    <p class="left-align truncate"><b>Nombre del juego</b></p>
-                    <a href="art_admin.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
+                    <p class="left-align truncate"><b>Five Nights At Freddy's</b></p>
+                    <a href="pags_art/art9_adm.php" class="text-light-blue text-darken-4 right-align link">Más información</a>
                 </div>
             </section>
             <div id="linea_verde" class="center-align mt-6"></div>

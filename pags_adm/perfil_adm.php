@@ -1,12 +1,14 @@
 <?php
 
     session_start();
-    //validación si no tiene sesión
     if(!isset($_SESSION["usuario"])){
-        header("refresh:0; url=../login.php");
+        header("refresh:0; url=../index.php");
         die();
     }
-
+    if(empty($_SESSION["admin"])){
+        header("refresh:0; url=../pags_usr/home.php");
+        die();
+    }
 ?>
 <!DOCTYPE html>
 <html lang="es">

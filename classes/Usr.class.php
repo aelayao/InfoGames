@@ -16,8 +16,47 @@
         function login (){
             $dbc = dbOpen();
 
-            //combrobar si es cuenta de admin
-            $logQuerry = 'select usu from usuarios where id_usu = 5;';
+            //$logQuerry = 'select id_usu, usu, pass from usuarios where usu ="'.$this->usuario.';"';
+            $logQuerry = 'select id_usu, usu, pass from usuarios where usu = :usuario;'; //??
+            $queryL = $dbc->prepare($logQuerry);
+            $queryL->bindValue(":usuario", $this->usuario);
+            $queryL->execute();
+            //este es un truco que me ense;o mizraim
+            $resultado = $queryL->fetch(PDO::FETCH_ASSOC);
+            
+            $dbc = dbClose();
+
+            //echo $resultado;
+             if(!$resultado || $this->contr != $resultado["pass"]){
+                http_response_code(401);
+                //echo "aaaaa";
+                echo "<h1>Usuario o contraseña incorrectos</h1>";
+                header("refresh:3; url=../sesion.php");
+                die();
+            }
+            http_response_code(201);
+            session_start();
+
+            $id = $resultado["id_usu"];
+            $_SESSION["usuario"] = $resultado["usu"];
+
+            if($resultado["id_usu"] == 5){
+                $_SESSION["admin"] = true;
+                header("refresh:0; url=../pags_adm/home_adm.php");
+                die();
+            }
+            else{
+                header("refresh:0; url=../pags_usr/home.php");
+                die();
+            }
+            
+            header("refresh:0; url=registro.php");
+            die();
+            
+
+            //referencia https://youtu.be/qp1zejfarv8?si=9r3lHQa33ifZQD67
+
+            /*$logQuerry = 'select usu from usuarios where id_usu = 5;';
             $query1 = $dbc->prepare($logQuerry);
             //$query1->execute();
 
@@ -28,7 +67,7 @@
             $logQuerryUsr = 'select usu, pass from usuarios where usu ="'.$this->usuario.'" and pass ="'.$this->contr.';"';
             $queryUsr = $dbc->prepare($logQuerryUsr);
 
-            /*if($this->usuario == $query1->execute()){
+            if($this->usuario == $query1->execute()){
                 if($this->contr == $query2->execute()){
                     echo("ehehehe");
                     http_response_code(201);
@@ -43,7 +82,7 @@
                 
                 http_response_code(401);
                 header("refresh:0; url=../index.php");
-            }*/
+            }
             
             if($queryUsr->execute()){
                 http_response_code(201);
@@ -55,7 +94,7 @@
             }
             http_response_code(401);
             header("refresh:0; url=../index.php");
-            die();
+            die();*/
 
             /*$adm = "admin";
             $pswAdm = "12345";

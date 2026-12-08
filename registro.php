@@ -2,8 +2,14 @@
 
     session_start();
     if(isset($_SESSION["usuario"])){
+        if(!empty($_SESSION["admin"])){
+            header("refresh:0; url=pags_adm/home_adm.php");
+            die();
+        }
+        else{
             header("refresh:0; url=pags_usr/home.php");
             die();
+        }      
     }
     
 ?>

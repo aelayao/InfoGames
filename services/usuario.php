@@ -23,7 +23,7 @@
         case "REGISTRARSE":
             $usr = new Usuario($_REQUEST["usuario"],$_REQUEST["contr"],$_REQUEST["correo"]);
 
-            $usr->registro();
+            //$usr->registro();
 
             if($usr->registro()){
                 http_response_code(201);

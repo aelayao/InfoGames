@@ -1,12 +1,14 @@
 <?php
 
     session_start();
-    //validación si no tiene sesión
     if(!isset($_SESSION["usuario"])){
-        header("refresh:0; url=../login.php");
+        header("refresh:0; url=../index.php");
         die();
     }
-
+    if(empty($_SESSION["admin"])){
+        header("refresh:0; url=../pags_usr/home.php");
+        die();
+    }
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -42,7 +44,11 @@
                             <li><a href="todos_adm.php" class="grey-text text-darken-4 navi hide-on-small-only" id="nav1">todos los artículos</a>
                             </li>
                             <li><a href="perfil_adm.php" class="grey-text text-darken-4 navi" id="nav2">perfil</a></li>
-                            <li><a href="" class="grey-text text-darken-4 navi nav3">cerrar sesión</a>
+                            <li>
+                                <form action="../services/usuario.php" class="browser-default">
+                                    <a href="" class="grey-text text-darken-4 navi nav3"><input type="submit" id="logout" value="cerrar sesion" name="request"></a>
+                                </form>
+                                
                             </li>
                         </ul>
                     </section>
@@ -73,7 +79,7 @@
 
                     <label for="img_g" class="lbl">Imagenes para la galería:</label><br>
                     <input type="file" id="img_g browser-default"><br><br>
-                    <button type="submit" class="boton light-green accent-4">GUARDAR</button> <a href="art_admin.php" class="boton_link pink">VOLVER</a>
+                    <button type="submit" class="boton light-green accent-4">GUARDAR</button> <a href="todos_adm.php" class="boton_link pink">VOLVER</a>
                 </form>
 
             </main>
