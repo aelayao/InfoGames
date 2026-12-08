@@ -57,7 +57,7 @@
                 <section class="row">
                     <section class="col s12 m8 l8">
                         <h1 id="sustitulob" >Perfil</h1>
-                        <form action="">
+                        <form action="actualizando.php">
                             <label for="correo" class="lbl">Correo electronico:</label><br>
                             <input type="text" name="correo" id="correo"class="inpt browser-default">
                             <br><br>

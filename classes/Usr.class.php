@@ -138,7 +138,7 @@
         function logout(){
             session_start();
             session_destroy();
-            header("refresh:0; url=../index.php");
+            header("refresh:0; url=../cerrar_sesion.php");
             die();
         }
 

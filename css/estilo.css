@@ -240,6 +240,39 @@ h2, .subt{
     font-size: 15px;
 }
 
+#actualizando::after{
+    font-family: Gaj;
+    color: var(--blanco);
+    font-size: 64px;
+    content: "";
+    animation-name: actualizando;
+    animation-duration: 2400ms;
+}
+@keyframes actualizando {
+    0%{content: "Actualizando";}
+    33%{content: "Actualizando.";}
+    66%{content: "Actualizando..";}
+    100%{content: "Actualizando...";}
+}
+#act_bg{
+    background-color: var(--negro);
+    background-image: none;
+}
+#ses::after{
+    font-family: Gaj;
+    color: var(--blanco);
+    font-size: 64px;
+    content: "";
+    animation-name: sesion;
+    animation-duration: 2400ms;
+}
+@keyframes sesion {
+    0%{content: "Cerrando sesión";}
+    33%{content: "Cerrando sesión.";}
+    66%{content: "Cerrando sesión..";}
+    100%{content: "Cerrando sesión...";}
+}
+
 
 @font-face {
     font-family: GP;
